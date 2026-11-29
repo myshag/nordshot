@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nordshot — AI product photos for small sellers</title>
+<meta name="description" content="Nordshot turns a seller's own product photo into clean, studio-style images for their store.">
+<style>
+  :root { --bg:#fafaf8; --fg:#1c1c1a; --muted:#5f5f5a; --line:#e3e3de; --accent:#2f5d50; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151514; --fg:#ececea; --muted:#a3a39e; --line:#2c2c2a; --accent:#8cc7b4; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:56px 16px 72px; }
+  h1 { font-size:2.2rem; line-height:1.15; margin:0 0 12px; letter-spacing:-0.02em; }
+  h2 { font-size:1.15rem; margin:40px 0 8px; }
+  .lead { font-size:1.2rem; color:var(--muted); margin:0 0 32px; }
+  .brand { color:var(--accent); font-weight:700; letter-spacing:0.04em; text-transform:uppercase; font-size:0.85rem; }
+  ol, ul { padding-left:1.2em; }
+  li { margin:6px 0; }
+  .box { border:1px solid var(--line); border-radius:10px; padding:16px 20px; }
+  footer { margin-top:56px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:0.9rem; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">Nordshot</p>
+  <h1>Studio-quality product photos from the photo you already have</h1>
+  <p class="lead">Nordshot is an AI tool for small online sellers. Upload a product photo, or point us at your listing, and get clean, consistent images ready for your store.</p>
+
+  <h2>How it works</h2>
+  <ol>
+    <li>Add your product: upload a photo, or paste a link to your own listing.</li>
+    <li>Pick a style: clean white background, lifestyle scene or a consistent catalog look.</li>
+    <li>Review the results and keep the ones you like. Nothing is published without your approval.</li>
+  </ol>
+
+  <h2>Etsy listings</h2>
+  <div class="box">
+    <p>A seller can paste a link to their own Etsy listing. Nordshot reads that listing's title and photos through the Etsy Open API (read-only) so the seller doesn't have to download and re-upload them.</p>
+    <ul>
+      <li>Read-only: we never change anything on Etsy.</li>
+      <li>No buyer data: we only read public listing information.</li>
+      <li>No scraping: listing data comes only from the official API.</li>
+    </ul>
+  </div>
+
+  <h2>Status</h2>
+  <p>Nordshot is in a private pilot with a small group of invited sellers.</p>
+
+  <footer>
+    <p>Questions: <a href="https://github.com/myshag/nordshot/issues">open an issue</a>.</p>
+    <p>The term "Etsy" is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.</p>
+  </footer>
+</main>
+</body>
+</html>
